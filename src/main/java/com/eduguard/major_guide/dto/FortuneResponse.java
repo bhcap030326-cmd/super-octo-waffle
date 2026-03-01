@@ -3,8 +3,6 @@ package com.eduguard.major_guide.dto;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.NoArgsConstructor;
-
-import java.util.HashMap;
 import java.util.Map;
 
 @Getter
