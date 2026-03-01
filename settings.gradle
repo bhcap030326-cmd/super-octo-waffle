@@ -1,0 +1,13 @@
+rootProject.name = 'major-guide'
+// settings.gradle
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenCentral()
+        maven {
+            url 'https://jitpack.io'
+            // gradle.properties에 정의한 변수 이름 사용
+            credentials { username jitpackToken }
+        }
+    }
+}
